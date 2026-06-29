@@ -1,0 +1,9 @@
+# internal handoff notes + dev tooling (not part of the published site)
+.remember/
+.taste/
+docs/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+desktop.ini
